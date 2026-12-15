@@ -21,6 +21,7 @@ There is no build step and no framework - just HTML, CSS and a few assets.
 | `/mononote/privacy/`, `/mononote/delete-my-data/` | `public/mononote/<name>/index.html` - directory-style; the privacy-policy and data-deletion URLs entered in the Mononote Play Console listing and shipped inside the app |
 | `/games/` (`privacy.html`, `terms.html`, `index.html`) | `public/games/` - the ten Oscillator games |
 | `/countdown/` (`privacy.html`, `terms.html`, `index.html`) | `public/countdown/` - Countdown Widget's site, copied from the Countdown repo's `site/`; its `[site]` URLs in both store listings and the app |
+| `/zdzierak/` (`index.html`, `privacy.html`) | `public/zdzierak/` - Zdzierak kalendarz's site, copied from the Zdzierak repo's `site/`; its `[site]` URLs in the Play listing and the app |
 | `/contact/` | `public/contact/index.html` |
 | `/app-ads.txt` | `public/app-ads.txt` - AdMob authorized sellers; **must** stay at the root |
 | `/.well-known/assetlinks.json`, `/.well-known/apple-app-site-association` | `public/.well-known/` - Planter Android/iOS deep-link association; **must** stay at the root |
