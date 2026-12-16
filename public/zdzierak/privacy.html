@@ -13,7 +13,7 @@
     <div class="nav"><a href="/zdzierak/">Zdzierak kalendarz</a> · <a href="#english">English</a></div>
 
     <h1>Polityka prywatności</h1>
-    <p><strong>Obowiązuje od:</strong> 15 grudnia 2026 r. <strong>Ostatnia zmiana:</strong> 16 grudnia 2026 r. (kto potwierdza zakup i aplikację, statystyki za Twoją zgodą, kopia zapasowa telefonu)</p>
+    <p><strong>Obowiązuje od:</strong> 15 grudnia 2026 r. <strong>Ostatnia zmiana:</strong> 16 grudnia 2026 r. (kto potwierdza zakup i aplikację, statystyki za Twoją zgodą, kopia zapasowa telefonu, iPhone)</p>
     <p>
       Zdzierak kalendarz (<code>com.oscillator.zdzierak</code>) to kalendarz z karteczkami na telefon.
       Wydaje go Oscillator Michał Dobrzański („my”), administrator opisanych tu danych. Na tej stronie piszemy,
@@ -32,7 +32,8 @@
       <li>
         <strong>Kod telefonu.</strong> Android nadaje każdej aplikacji osobny identyfikator telefonu. Aplikacja robi
         z niego jednokierunkowy skrót (SHA-256) i wysyła tylko ten skrót. Nie da się z niego odczytać ani
-        identyfikatora, ani tego, kim jesteś.
+        identyfikatora, ani tego, kim jesteś. Na iPhonie aplikacja sama losuje numer, trzyma go w pęku kluczy telefonu
+        i wysyła tylko jego skrót.
       </li>
       <li><strong>Numer Twojej pierwszej kartki</strong> i chwilę zapisu, czyli dzień, w którym kalendarz został otwarty po raz pierwszy.</li>
     </ul>
@@ -52,6 +53,7 @@
     <h2 id="statystyki">Statystyki, jeśli się zgodzisz</h2>
     <p>
       Po samouczku aplikacja pyta raz, czy możemy uczyć się z tego, jak używasz kalendarza. Bez Twojego „tak” niczego nie mierzymy.
+      Na iPhonie statystyk na razie nie ma wcale.
       Zdanie zmienisz w każdej chwili: <strong>Ustawienia → Pomagam ulepszać Zdzieraka</strong>. Wtedy wysyłanie ustaje od razu,
       a to, co zebrał telefon, jest kasowane. Wysyłamy tylko to:
     </p>
@@ -76,8 +78,9 @@
       <li>Pobrane kartki. Leżą w telefonie zaszyfrowane.</li>
       <li>
         Zachowane kartki, miejsce w kalendarzu, kolory i pozostałe ustawienia, także to, czy zgadzasz się na statystyki.
-        Od wersji 1.0.6 dopisuje je do swojej kopii zapasowej Android, jeśli masz ją włączoną. Dzięki temu wracają na nowym
-        telefonie i po ponownej instalacji. Kopia leży na Twoim koncie Google, my jej nie widzimy. Wyłączysz ją w ustawieniach telefonu.
+        Telefon dopisuje je do swojej kopii zapasowej, jeśli masz ją włączoną (na Androidzie od wersji 1.0.6). Dzięki temu
+        wracają na nowym telefonie i po ponownej instalacji. Kopia leży na Twoim koncie Google albo Apple, my jej nie widzimy.
+        Wyłączysz ją w ustawieniach telefonu.
       </li>
       <li>
         Ruch telefonu. Dzięki czujnikom zerwana kartka kołysze się razem z dłonią. Odczyty służą tylko do rysowania
@@ -100,7 +103,11 @@
         i to, czy aplikację zainstalowało konto Google z tego telefonu. My dostajemy tylko odpowiedź: tak albo nie.
       </li>
       <li>
-        <strong>RevenueCat, Inc. (USA).</strong> Sprawdza w Google Play, czy zakup jest prawdziwy, i pamięta go na nasze zlecenie.
+        <strong>App Store (Apple).</strong> Na iPhonie za kalendarz płacisz w App Store, na zasadach Apple. W zestawieniach
+        sprzedaży dostajemy od Apple kwotę, kraj i rodzaj urządzenia, bez nazwiska i danych karty.
+      </li>
+      <li>
+        <strong>RevenueCat, Inc. (USA).</strong> Sprawdza w Google Play albo w App Store, czy zakup jest prawdziwy, i pamięta go na nasze zlecenie.
         Aplikacja łączy się z tą firmą dopiero wtedy, gdy otworzysz okno zakupu, gdy kalendarz jest już kupiony albo gdy wraca
         na telefon, na którym już była, lub przechodzi z kopią zapasową na nowy. RevenueCat widzi wtedy także adres IP, model telefonu i wersję systemu.
         Więcej: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.
@@ -118,7 +125,7 @@
     <p>
       Możesz poprosić o wgląd w swój zapis, o kopię, o poprawienie, o ograniczenie jego używania albo o usunięcie, możesz też wnieść sprzeciw.
       Najprościej zrobić to w aplikacji: <strong>Ustawienia → Napisz do nas</strong>. Zostaw w liście kod telefonu, bo tylko
-      po nim możemy odnaleźć zapis. Jeśli chodzi o zakup, podaj numer zamówienia z wiadomości od Google. Odpowiadamy najpóźniej w ciągu miesiąca. Po usunięciu i ponownej instalacji aplikacja
+      po nim możemy odnaleźć zapis. Jeśli chodzi o zakup, podaj numer zamówienia z wiadomości od sklepu. Odpowiadamy najpóźniej w ciągu miesiąca. Po usunięciu i ponownej instalacji aplikacja
       założy nowy zapis.
     </p>
     <p>Masz też prawo do skargi do Prezesa Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl/">uodo.gov.pl</a>).</p>
@@ -134,7 +141,7 @@
 
     <div lang="en" id="english">
       <h1>Privacy Policy</h1>
-      <p><strong>Effective date:</strong> 15 December 2026. <strong>Last updated:</strong> 16 December 2026 (who confirms the purchase and the app, statistics with your consent, the phone's backup)</p>
+      <p><strong>Effective date:</strong> 15 December 2026. <strong>Last updated:</strong> 16 December 2026 (who confirms the purchase and the app, statistics with your consent, the phone's backup, the iPhone)</p>
       <p>
         Zdzierak kalendarz (<code>com.oscillator.zdzierak</code>) is a tear-off calendar for the phone, published by
         Oscillator Michał Dobrzański (“we”), the controller of the data described here.
@@ -151,7 +158,8 @@
       <ul>
         <li>
           <strong>The phone's code.</strong> Android gives every app its own identifier of the phone. The app turns it into a one-way
-          hash (SHA-256) and sends only that hash. Neither the identifier nor who you are can be read from it.
+          hash (SHA-256) and sends only that hash. Neither the identifier nor who you are can be read from it. On an iPhone the app
+          makes up a random number itself, keeps it in the phone's keychain and sends only its hash.
         </li>
         <li><strong>The number of your first page</strong> and the time it was stored, that is the day the calendar was first opened.</li>
       </ul>
@@ -170,6 +178,7 @@
       <h2 id="statistics">Statistics, if you agree</h2>
       <p>
         After the tutorial the app asks once whether we may learn from how you use the calendar. Without your yes we measure nothing.
+        On the iPhone there are no statistics at all for now.
         You can change your mind at any time: <strong>Ustawienia → Pomagam ulepszać Zdzieraka</strong>. Sending then stops at once, and
         what the phone has collected is deleted. We send only this:
       </p>
@@ -193,9 +202,10 @@
       <ul>
         <li>Downloaded pages. They lie on the phone encrypted.</li>
         <li>
-          Kept pages, your place in the calendar, colours and other settings, including whether you agree to statistics. From version
-          1.0.6 on, Android adds them to its own backup if you have it switched on, so that they come back on a new phone and after
-          installing the app again. The backup is in your Google account and we cannot see it. You can switch it off in the phone's settings.
+          Kept pages, your place in the calendar, colours and other settings, including whether you agree to statistics. The phone adds
+          them to its own backup if you have it switched on (on Android from version 1.0.6 on), so that they come back on a new phone
+          and after installing the app again. The backup is in your Google or Apple account and we cannot see it. You can switch it off
+          in the phone's settings.
         </li>
         <li>Motion. The sensors make a torn page sway with your hand. Readings are used for drawing only, and are never stored or sent.</li>
       </ul>
@@ -214,7 +224,11 @@
           get the answer: yes or no.
         </li>
         <li>
-          <strong>RevenueCat, Inc. (USA).</strong> Checks with Google Play that the purchase is real and remembers it on our behalf. The
+          <strong>App Store (Apple).</strong> On an iPhone you pay for the calendar in the App Store, under Apple's terms. Apple's sales
+          reports tell us the amount, the country and the kind of device, with no name and no card details.
+        </li>
+        <li>
+          <strong>RevenueCat, Inc. (USA).</strong> Checks with Google Play or the App Store that the purchase is real and remembers it on our behalf. The
           app contacts this company only when you open the purchase window, when the calendar has been bought, or when the app comes back
           to a phone it was on before or moves to a new one with the phone's backup. RevenueCat then also sees the IP address, the phone model and the version of the system.
           More: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.
@@ -233,7 +247,7 @@
       <p>
         You can ask to see your record, for a copy, to have it corrected, restricted or deleted, and you can object to it. The
         easiest way is in the app: <strong>Ustawienia → Napisz do nas</strong> (Settings → Write to us). Leave the phone's code in the
-        letter, because it is the only way to find the record. For a purchase, give the order number from Google's message. We answer within a month at the latest. After a deletion, installing the
+        letter, because it is the only way to find the record. For a purchase, give the order number from the store's message. We answer within a month at the latest. After a deletion, installing the
         app again creates a new record.
       </p>
       <p>You can also complain to the Polish data protection authority, Prezes Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl/en">uodo.gov.pl</a>).</p>
